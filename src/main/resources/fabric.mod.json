@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "cube-mapping",
+	"version": "${version}",
+	"name": "Cube Mapping",
+	"description": "This mod takes a screenshot for cube mapping with a modified FOV and a 1024×1024 window.",
+	"authors": [
+		"David Waster"
+	],
+	"contact": {
+		"homepage": "https://github.com/David256/cube-mapping-fabric-mod",
+		"sources": "https://github.com/David256/cube-mapping-fabric-mod"
+	},
+	"license": "CC BY-NC-SA 4.0",
+	"icon": "assets/cube-mapping/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"co.ordenada.fabric.cubemapping.CubeMapping"
+		],
+		"client": [
+			"co.ordenada.fabric.cubemapping.CubeMappingClient"
+		]
+	},
+	"mixins": [
+		"cube-mapping.mixins.json",
+		{
+			"config": "cube-mapping.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
